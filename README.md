@@ -9,11 +9,11 @@ same data, interactive.
 
 <!-- STATS:START -->
 
-<sub>Updated 04 Dec 2026, 05:19 UTC &nbsp;·&nbsp; 186 days tracked &nbsp;·&nbsp; 01 Jun 2026 – 03 Dec 2026</sub>
+<sub>Updated 05 Dec 2026, 13:27 UTC &nbsp;·&nbsp; 186 days tracked &nbsp;·&nbsp; 01 Jun 2026 – 03 Dec 2026</sub>
 
 | Consistency | Total time | Median weekly time | Last 7 days | Last 30 days |
 |:-:|:-:|:-:|:-:|:-:|
-| **96%** | **194** h | **7.7** h | **4.1** h | **30.2** h |
+| **96%** | **194** h | **7.7** h | **4.4** h | **30.6** h |
 
 ## Study calendar
 
@@ -30,7 +30,7 @@ same data, interactive.
 | Listening | 6,427 min | 107.1 h | 150 (81%) |
 | Grammar | 455 quizzes | 37.9 h | 109 (59%) |
 | Vocab | 11,349 cards | 15.8 h | 94 (51%) |
-| Reading | 920 min | 15.3 h | 50 (27%) |
+| Reading | 940 min | 15.7 h | 51 (27%) |
 | Writing | 20 prompts | 5.0 h | 17 (9%) |
 | Speaking | 745 min | 12.4 h | 39 (21%) |
 | **Total** | | **194 h** | |
@@ -78,7 +78,7 @@ same data, interactive.
 | Listening | 145 min |
 | Grammar | 0 quizzes |
 | Vocab | 0 cards |
-| Reading | 90 min |
+| Reading | 110 min |
 | Writing | 0 prompts |
 | Speaking | 10 min |
 
