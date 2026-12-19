@@ -9,11 +9,11 @@ same data, interactive.
 
 <!-- STATS:START -->
 
-<sub>Updated 18 Dec 2026, 10:38 UTC &nbsp;·&nbsp; 200 days tracked &nbsp;·&nbsp; 01 Jun 2026 – 17 Dec 2026</sub>
+<sub>Updated 19 Dec 2026, 10:07 UTC &nbsp;·&nbsp; 201 days tracked &nbsp;·&nbsp; 01 Jun 2026 – 18 Dec 2026</sub>
 
 | Consistency | Total time | Median weekly time | Last 7 days | Last 30 days |
 |:-:|:-:|:-:|:-:|:-:|
-| **96%** | **210** h | **7.7** h | **5.9** h | **28.3** h |
+| **97%** | **211** h | **7.7** h | **6.2** h | **27.5** h |
 
 ## Study calendar
 
@@ -27,13 +27,13 @@ same data, interactive.
 
 | Skill | Total | Time | Days practiced |
 |:--|--:|--:|--:|
-| Listening | 7,072 min | 117.9 h | 164 (82%) |
+| Listening | 7,122 min | 118.7 h | 165 (82%) |
 | Grammar | 458 quizzes | 38.2 h | 110 (55%) |
 | Vocab | 11,924 cards | 16.6 h | 98 (49%) |
-| Reading | 1,145 min | 19.1 h | 58 (29%) |
+| Reading | 1,160 min | 19.3 h | 59 (29%) |
 | Writing | 24 prompts | 6.0 h | 20 (10%) |
-| Speaking | 745 min | 12.4 h | 39 (20%) |
-| **Total** | | **210 h** | |
+| Speaking | 745 min | 12.4 h | 39 (19%) |
+| **Total** | | **211 h** | |
 
 ## 7-day rolling trend
 
@@ -78,11 +78,11 @@ same data, interactive.
 | Listening | 250 min |
 | Grammar | 3 quizzes |
 | Vocab | 0 cards |
-| Reading | 45 min |
+| Reading | 60 min |
 | Writing | 3 prompts |
 | Speaking | 0 min |
 
-<sub>Total time converts counts to minutes: vocab 5s/card · grammar 5min/lesson · writing 15min/prompt. 149 h of that is logged directly.</sub>
+<sub>Total time converts counts to minutes: vocab 5s/card · grammar 5min/lesson · writing 15min/prompt. 150 h of that is logged directly.</sub>
 
 <!-- STATS:END -->
 
