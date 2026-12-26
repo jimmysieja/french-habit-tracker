@@ -9,7 +9,7 @@ same data, interactive.
 
 <!-- STATS:START -->
 
-<sub>Updated 25 Dec 2026, 11:37 UTC &nbsp;·&nbsp; 206 days tracked &nbsp;·&nbsp; 01 Jun 2026 – 23 Dec 2026</sub>
+<sub>Updated 26 Dec 2026, 11:02 UTC &nbsp;·&nbsp; 206 days tracked &nbsp;·&nbsp; 01 Jun 2026 – 23 Dec 2026</sub>
 
 | Consistency | Total time | Median weekly time | Last 7 days | Last 30 days |
 |:-:|:-:|:-:|:-:|:-:|
