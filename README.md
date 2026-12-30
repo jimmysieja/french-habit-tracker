@@ -9,11 +9,11 @@ same data, interactive.
 
 <!-- STATS:START -->
 
-<sub>Updated 29 Dec 2026, 12:43 UTC &nbsp;·&nbsp; 211 days tracked &nbsp;·&nbsp; 01 Jun 2026 – 28 Dec 2026</sub>
+<sub>Updated 30 Dec 2026, 11:57 UTC &nbsp;·&nbsp; 212 days tracked &nbsp;·&nbsp; 01 Jun 2026 – 29 Dec 2026</sub>
 
 | Consistency | Total time | Median weekly time | Last 7 days | Last 30 days |
 |:-:|:-:|:-:|:-:|:-:|
-| **95%** | **217** h | **7.6** h | **3.2** h | **26.9** h |
+| **95%** | **217** h | **7.6** h | **2.2** h | **27.3** h |
 
 ## Study calendar
 
@@ -27,8 +27,8 @@ same data, interactive.
 
 | Skill | Total | Time | Days practiced |
 |:--|--:|--:|--:|
-| Listening | 7,467 min | 124.5 h | 172 (82%) |
-| Grammar | 462 quizzes | 38.5 h | 111 (53%) |
+| Listening | 7,467 min | 124.5 h | 172 (81%) |
+| Grammar | 467 quizzes | 38.9 h | 112 (53%) |
 | Vocab | 11,924 cards | 16.6 h | 98 (46%) |
 | Reading | 1,145 min | 19.1 h | 58 (27%) |
 | Writing | 24 prompts | 6.0 h | 20 (9%) |
@@ -75,8 +75,8 @@ same data, interactive.
 
 | Skill | Last 7 days |
 |:--|--:|
-| Listening | 175 min |
-| Grammar | 4 quizzes |
+| Listening | 85 min |
+| Grammar | 9 quizzes |
 | Vocab | 0 cards |
 | Reading | 0 min |
 | Writing | 0 prompts |
